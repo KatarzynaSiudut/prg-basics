@@ -1,17 +1,24 @@
 def f(n):
-    licznik = 0
-    kandydat = 1
-    
-    while licznik < n:
-        kandydat += 1
-        
-        czy_pierwsza = True
-        for i in range(2, kandydat):
-            if kandydat % i == 0:
-                czy_pierwsza = False
+    x = 2
+    wynik = 0
+
+    while n > 0:
+        pierwsza = True
+
+        for t in range(2, x):
+            if x % t == 0:
+                pierwsza = False
                 break
-                
-        if czy_pierwsza:
-            licznik += 1
-            
-    return kandydat
+
+        if pierwsza:
+            n -= 1
+            wynik = x
+
+        x += 1
+
+    return wynik
+
+
+
+
+

@@ -13,3 +13,11 @@ print(f'f(1) returns "{f(1)}"')
 
 
 
+
+
+
+
+
+def f(n):
+  if n >0:
+    return ("*/" * (n-1) + "*")

@@ -18,3 +18,14 @@ print(f"Number {number} in the range <{x},{y}>: {result}")
 
 
 
+
+
+
+
+
+
+
+
+
+
+

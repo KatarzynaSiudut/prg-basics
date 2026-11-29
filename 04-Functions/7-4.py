@@ -19,13 +19,8 @@ print(text)
 print(f"The number of letter '{letter}': {result}")
 
 
-
-
-
-
-
-
-
-
-
-    
+def f(text,letter):
+    suma = 0
+    for x in text:
+        if x == letter:
+            suma += 1
