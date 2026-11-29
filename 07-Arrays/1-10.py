@@ -2,9 +2,15 @@
 # Prints test statistics
 #
 test_results = [
+<<<<<<< HEAD
    False, True, False, True, True,
    True, True, False, True, True,
    False, True, True, True, False
+=======
+   'False', 'True', 'False', 'True', 'True',
+   'True', 'True', 'False', 'True', 'True',
+   'False', 'True', 'True', 'True', 'False'
+>>>>>>> 4c055f3feebfaf09a24f9e641c861fd7df7a89bf
 ]
 
 # calculates the number of test questions

@@ -1,6 +1,9 @@
+<<<<<<< HEAD
 ###
 # The weather station report
 #
+=======
+>>>>>>> 4c055f3feebfaf09a24f9e641c861fd7df7a89bf
 temperatures = [
  3, 7, 1, -2, 6, -4, 5, 1, 2, 3,
  4, -1, 0, 2, -1, -2, 5, -2, 7, 2,
